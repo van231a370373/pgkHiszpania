@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Override styles for proper video integration */
+iframe {
+  overflow: hidden !important;
+  max-width: 100%;
+}
+
+.aspect-video iframe,
+.aspect-video video {
+  width: 100% !important;
+  height: 100% !important;
+}
